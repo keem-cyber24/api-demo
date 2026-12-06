@@ -84,11 +84,11 @@ jobs:
           docker cp api-demo:/var/log/apache2/api_error.log ./api_error.log
           ls -al
           #grep '\[php:error\]' /var/log/apache2/api_error.log > errors.txt
-          if [ -s errors.txt ]; then 
+          if [ -s errors.txt ]; then
             echo "Errors Found:"
             cat api_error.log
             exit 1
-          else 
+          else
             echo "No errors found";
             exit 0
           fi
